@@ -26,8 +26,8 @@ Personal portfolio showcasing my projects, experiments, and interests in AI/ML d
 | **Frameworks** | Flask |
 | **AI/ML Tools** | Gen AI, TensorFlow, Scikit-learn |
 | **Utilities** | Git, VS Code, Kaggle, Google Collab |
-| **Hosting** | Netlify, Railway |
-| **Database** | Structured Query Language |
+| **Hosting** | Netlify, Railway, Render|
+| **Database** | Postgre SQL |
 ---
 
 ## 📫 Contact
