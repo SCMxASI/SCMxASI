@@ -22,7 +22,7 @@ Personal portfolio showcasing my projects, experiments, and interests in AI/ML d
 
 | Area | Technologies |
 |------|---------------|
-| **Languages** | Python, C++, JavaScript, HTML, CSS |
+| **Languages** | Python, JavaScript, HTML, CSS |
 | **Frameworks** | Flask |
 | **AI/ML Tools** | Gen AI, TensorFlow, Scikit-learn |
 | **Utilities** | Git, VS Code, Kaggle, Google Collab |
